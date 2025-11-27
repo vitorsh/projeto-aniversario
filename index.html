@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Aniversário 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>🎉 Minha Festa de Aniversário 🎉</h1>
+      <p>Você está convidado(a) para comemorar comigo!</p>
+      <p class="date">📅 15 de Agosto de 2025</p>
+      <a href="#confirmar" class="btn">Confirmar Presença</a>
+    </div>
+  </header>
+
+  <section class="about">
+    <h2>Sobre o Evento</h2>
+    <p>
+      Vai ser uma festa incrível com música, amigos, comida boa e muita diversão!  
+      Espero você nessa data tão especial para celebrarmos juntos.
+    </p>
+  </section>
+
+  <section class="countdown-section">
+    <h2>Contagem Regressiva 🎈</h2>
+    <div id="countdown">
+      <div><span id="dias"></span>Dias</div>
+      <div><span id="horas"></span>Horas</div>
+      <div><span id="minutos"></span>Minutos</div>
+      <div><span id="segundos"></span>Segundos</div>
+    </div>
+  </section>
+
+  <section id="confirmar" class="confirmar">
+    <h2>Confirme sua Presença</h2>
+
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <button class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Feito com ❤️ para o meu aniversário</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
